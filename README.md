@@ -1,23 +1,8 @@
-Hello there! My name is Daniel Wu. My pronouns are He/Him.
+# Daniel Wu
 
-I am currently a student at the Rutgers University Honors College, New Brunswick, pursuing a B.A. in Computer Science and a B.S. in Data Science. I am planning to graduate by May 2026. As a student, I am continuously learning through my classes as well as my own endeavors. I am a curious individual who wants to understand how different systems and processes work.
+Software engineer. I graduated from Rutgers University, New Brunswick in May 2026 with a B.A. in Computer Science and a B.S. in Data Science.
 
-I am currently working on acquiring new certificates to showcase my knowledge.
+## Now
 
-Contact:
-Email: 2022wuda@gmail.com
-
-Interests: Not everything is always about computers and tech! I enjoy working out at the gym and meeting new people there. I am also into cars and motorcycles, as well as maintaining my vehicles. Currently, I'm riding a Yamaha R7. I also snowboard during the winter and am always willing to tackle a double black diamond. Some might call me an adrenaline junkie.
-
-Favorite Quote:
-
-"Jack of all trades, master of none, though oftentimes better than master of one."
-
-This is a quote I tend to relate to. My skill set is diverse; I like to fill in the gaps in a team and support wherever it is needed most. One person can only do so much compared to a cohesive and fluid team in any field.
-
-
-
-
-<!---
-Daniel-Wu04/Daniel-Wu04 is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+- **The Education University of Hong Kong**, research assistant and software engineer (contract), since June 2026. I build iPay, a research-panel platform in Django and PostgreSQL that handles participant enrollment, study matching and incentive payouts for an 8,000-member panel.
+- **TubeGen AI**, software developer, March to December 2026. I owned the YouTube Chrome extension, rebuilt an LLM pipeline to run at about a quarter of the cost, and built a rate-limiting proxy service and Stripe subscription flows, in TypeScript, React and NestJS.
